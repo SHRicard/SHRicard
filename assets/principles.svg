@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="134" viewBox="0 0 880 134" role="img" aria-labelledby="t">
+  <title id="t">Cómo trabajo: El front muestra; el back permite. Primero entender el negocio, después el código. Si se rompe en producción, no vale decir que lo escribió la IA.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101626"/><stop offset="1" stop-color="#0A0E17"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".22"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect x="5" y="2" width="870" height="130" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+    .lbl{font-size:11px;font-weight:700;letter-spacing:2px;fill:#64748B}
+    .chip{fill:#FFFFFF;fill-opacity:.04;stroke:#FFFFFF;stroke-opacity:.10}
+    .ct{font-size:12.5px;fill:#E2E8F0;font-weight:500}
+    .up{opacity:0;animation:up .6s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .q{opacity:0;animation:q 15s infinite both}@keyframes q{0%{opacity:0;transform:translateY(6px)}3%{opacity:1;transform:none}30%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-6px)}100%{opacity:0}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect x="5" y="2" width="870" height="130" fill="url(#bg)"/>
+    <ellipse cx="5" cy="2" rx="652" ry="117" fill="url(#glow)"/>
+  </g>
+  <rect x="5.5" y="2.5" width="869" height="129" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <text x="40" y="96" class="s" style="font-size:84px;font-weight:800" fill="url(#g)" fill-opacity=".9">“</text>
+  <rect x="104" y="27" width="4" height="12" rx="2" fill="url(#g)"/>
+  <text x="116" y="37" class="s lbl">CÓMO TRABAJO</text>
+  <g class="q" style="animation-delay:0s">
+    <text x="104" y="78" class="s" style="font-size:21px;font-weight:700" fill="#F8FAFC">El front muestra; el back permite.</text>
+    <text x="104" y="104" class="s" style="font-size:13px" fill="#64748B">— sobre permisos y arquitectura · 1/3</text>
+  </g>
+  <g class="q" style="animation-delay:5s">
+    <text x="104" y="78" class="s" style="font-size:21px;font-weight:700" fill="#F8FAFC">Primero entender el negocio. Después, el código.</text>
+    <text x="104" y="104" class="s" style="font-size:13px" fill="#64748B">— sobre producto · 2/3</text>
+  </g>
+  <g class="q" style="animation-delay:10s">
+    <text x="104" y="78" class="s" style="font-size:21px;font-weight:700" fill="#F8FAFC">Si se rompe en producción, no vale decir “lo escribió la IA”.</text>
+    <text x="104" y="104" class="s" style="font-size:13px" fill="#64748B">— sobre IA con criterio · 3/3</text>
+  </g>
+</svg>

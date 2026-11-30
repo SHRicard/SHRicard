@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="441" height="210" viewBox="0 0 441 210" role="img" aria-labelledby="t">
+  <title id="t">useTeam Pocket — Grabás por Bluetooth y la IA transcribe, resume, arma tareas y te responde con citas. Stack: Expo · NestJS · OpenAI · Embeddings</title>
+  <defs><clipPath id="c"><rect x="5" y="2" width="431" height="206" rx="28"/></clipPath></defs>
+  <style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.up{opacity:0;animation:up .6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fade{opacity:0;animation:fd .45s ease-out forwards}@keyframes fd{to{opacity:1}}
+.blink{animation:bk 1.1s steps(1) infinite}@keyframes bk{50%{opacity:0}}
+</style>
+<rect x="5" y="2" width="431" height="206" rx="28" fill="#EDE9FE"/><circle cx="52" cy="52" r="22" fill="#7C3AED"/><rect x="47" y="39" width="10" height="17" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 51 C42 63 62 63 62 51 M52 60 V65" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="86" y="57" class="s" style="font-size:10.5px;font-weight:800;letter-spacing:1.3px" fill="#7C3AED">IA · VOZ</text><path d="M399 52 L411 40 M403 40 H411 V48" fill="none" stroke="#2E1065" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="30" y="112" class="s" style="font-size:24px;font-weight:800;letter-spacing:-0.5px" fill="#2E1065">useTeam Pocket</text><text x="30" y="138" class="s" style="font-size:13px;font-weight:400" fill="#2E1065" fill-opacity="0.72">Grabás por Bluetooth y la IA transcribe, resume,</text><text x="30" y="157" class="s" style="font-size:13px;font-weight:400" fill="#2E1065" fill-opacity="0.72">arma tareas y te responde con citas.</text><text x="30" y="188" class="m" style="font-size:11.5px;font-weight:700" fill="#7C3AED">Expo · NestJS · OpenAI · Embeddings</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350" role="img" aria-labelledby="t">
+  <title id="t">neofetch — Ubuntu 26.04 LTS, Lenovo Legion 5 Pro, Ryzen 7 6800H, RTX 3060, 16 GiB, VS Code, bash</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset=".55" stop-color="#3FB950"/>
+      <stop offset="1" stop-color="#BC8CFF"/>
+    </linearGradient>
+    <linearGradient id="logo" gradientUnits="userSpaceOnUse" x1="43" y1="88" x2="249" y2="218">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#BC8CFF"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;font-size:15px}
+    .k{fill:#00D4FF;font-weight:700}.v{fill:#C9D1D9}.dim{fill:#7D8590}
+    .row{opacity:0;animation:in .4s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+  </style>
+
+  <rect x="1" y="1" width="878" height="348" rx="14" fill="#0D1117"/>
+  <path d="M15 1.5H865A13.5 13.5 0 0 1 878.5 15V42H1.5V15A13.5 13.5 0 0 1 15 1.5Z" fill="#161B22"/>
+  <line x1="1.5" y1="42" x2="878.5" y2="42" stroke="#30363D"/>
+  <rect x="1" y="1" width="878" height="348" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <circle cx="24" cy="21.5" r="6" fill="#FF5F57"/>
+  <circle cx="44" cy="21.5" r="6" fill="#FEBC2E"/>
+  <circle cx="64" cy="21.5" r="6" fill="#28C840"/>
+  <text x="440" y="26" text-anchor="middle" class="mono dim" style="font-size:13px">ricardo@legion: ~ — neofetch</text>
+
+  <!-- logo pixel-art "RR" -->
+  <g fill="url(#logo)">
+    <rect x="43" y="88" width="16" height="16" rx="3"/>
+    <rect x="62" y="88" width="16" height="16" rx="3"/>
+    <rect x="81" y="88" width="16" height="16" rx="3"/>
+    <rect x="100" y="88" width="16" height="16" rx="3"/>
+    <rect x="157" y="88" width="16" height="16" rx="3"/>
+    <rect x="176" y="88" width="16" height="16" rx="3"/>
+    <rect x="195" y="88" width="16" height="16" rx="3"/>
+    <rect x="214" y="88" width="16" height="16" rx="3"/>
+    <rect x="43" y="107" width="16" height="16" rx="3"/>
+    <rect x="119" y="107" width="16" height="16" rx="3"/>
+    <rect x="157" y="107" width="16" height="16" rx="3"/>
+    <rect x="233" y="107" width="16" height="16" rx="3"/>
+    <rect x="43" y="126" width="16" height="16" rx="3"/>
+    <rect x="119" y="126" width="16" height="16" rx="3"/>
+    <rect x="157" y="126" width="16" height="16" rx="3"/>
+    <rect x="233" y="126" width="16" height="16" rx="3"/>
+    <rect x="43" y="145" width="16" height="16" rx="3"/>
+    <rect x="62" y="145" width="16" height="16" rx="3"/>
+    <rect x="81" y="145" width="16" height="16" rx="3"/>
+    <rect x="100" y="145" width="16" height="16" rx="3"/>
+    <rect x="157" y="145" width="16" height="16" rx="3"/>
+    <rect x="176" y="145" width="16" height="16" rx="3"/>
+    <rect x="195" y="145" width="16" height="16" rx="3"/>
+    <rect x="214" y="145" width="16" height="16" rx="3"/>
+    <rect x="43" y="164" width="16" height="16" rx="3"/>
+    <rect x="81" y="164" width="16" height="16" rx="3"/>
+    <rect x="157" y="164" width="16" height="16" rx="3"/>
+    <rect x="195" y="164" width="16" height="16" rx="3"/>
+    <rect x="43" y="183" width="16" height="16" rx="3"/>
+    <rect x="100" y="183" width="16" height="16" rx="3"/>
+    <rect x="157" y="183" width="16" height="16" rx="3"/>
+    <rect x="214" y="183" width="16" height="16" rx="3"/>
+    <rect x="43" y="202" width="16" height="16" rx="3"/>
+    <rect x="119" y="202" width="16" height="16" rx="3"/>
+    <rect x="157" y="202" width="16" height="16" rx="3"/>
+    <rect x="233" y="202" width="16" height="16" rx="3"/>
+  </g>
+  <text x="147" y="262" text-anchor="middle" class="mono dim" style="font-size:13px">// el código es poesía</text>
+
+  <!-- info -->
+  <g class="mono">
+    <text x="320" y="78"><tspan class="k">ricardo</tspan><tspan class="dim">@</tspan><tspan class="k">legion</tspan></text>
+    <text x="320" y="96" class="dim">─────────────────────</text>
+    <g class="row" style="animation-delay:.10s"><text x="320" y="122" class="k">OS</text><text x="440" y="122" class="v">Ubuntu 26.04.1 LTS x86_64</text></g>
+    <g class="row" style="animation-delay:.18s"><text x="320" y="146" class="k">Host</text><text x="440" y="146" class="v">Lenovo Legion 5 Pro 16ARH7H</text></g>
+    <g class="row" style="animation-delay:.26s"><text x="320" y="170" class="k">Kernel</text><text x="440" y="170" class="v">Linux 7.0.0-44-generic</text></g>
+    <g class="row" style="animation-delay:.34s"><text x="320" y="194" class="k">DE</text><text x="440" y="194" class="v">GNOME 50 · Wayland</text></g>
+    <g class="row" style="animation-delay:.42s"><text x="320" y="218" class="k">CPU</text><text x="440" y="218" class="v">AMD Ryzen 7 6800H (16 hilos)</text></g>
+    <g class="row" style="animation-delay:.50s"><text x="320" y="242" class="k">GPU</text><text x="440" y="242" class="v">NVIDIA RTX 3060 Laptop + Radeon 680M</text></g>
+    <g class="row" style="animation-delay:.58s"><text x="320" y="266" class="k">Memoria</text><text x="440" y="266" class="v">16 GiB</text></g>
+    <g class="row" style="animation-delay:.66s"><text x="320" y="290" class="k">Shell</text><text x="440" y="290" class="v">bash <tspan class="dim">·</tspan> VS Code</text></g>
+    <g class="row" style="animation-delay:.74s"><text x="320" y="314" class="k">Combustible</text><text x="440" y="314" class="v">mate <tspan class="dim">+</tspan> días de lluvia</text></g>
+  </g>
+
+  <!-- paleta -->
+  <g transform="translate(700 300)">
+    <rect x="0" y="0" width="20" height="16" rx="3" fill="#FF5F57"/>
+    <rect x="22" y="0" width="20" height="16" rx="3" fill="#FEBC2E"/>
+    <rect x="44" y="0" width="20" height="16" rx="3" fill="#3FB950"/>
+    <rect x="66" y="0" width="20" height="16" rx="3" fill="#00D4FF"/>
+    <rect x="88" y="0" width="20" height="16" rx="3" fill="#BC8CFF"/>
+    <rect x="110" y="0" width="20" height="16" rx="3" fill="#F778BA"/>
+    <rect x="132" y="0" width="20" height="16" rx="3" fill="#C9D1D9"/>
+  </g>
+</svg>

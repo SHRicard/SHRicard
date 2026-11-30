@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="882" height="140" viewBox="0 0 882 140" role="img" aria-labelledby="t">
+  <title id="t">Cómo trabajo: El front muestra; el back permite. Primero entender el negocio. Después, el código. Si se rompe en producción, no vale decir “lo escribió la IA”.</title>
+  <defs><clipPath id="c"><rect x="5" y="2" width="872" height="136" rx="28"/></clipPath><linearGradient id="qg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB923C"/><stop offset=".5" stop-color="#F472B6"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+  <style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.up{opacity:0;animation:up .6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fade{opacity:0;animation:fd .45s ease-out forwards}@keyframes fd{to{opacity:1}}
+.blink{animation:bk 1.1s steps(1) infinite}@keyframes bk{50%{opacity:0}}
+.q{opacity:0;animation:q 15s infinite both}@keyframes q{0%{opacity:0;transform:translateY(6px)}3%{opacity:1;transform:none}30%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-6px)}100%{opacity:0}}</style>
+<rect x="5" y="2" width="872" height="136" rx="28" fill="#0F172A"/><text x="36" y="104" class="s" style="font-size:96px;font-weight:800" fill="url(#qg)">“</text><text x="108" y="42" class="s" style="font-size:11px;font-weight:700;letter-spacing:2px" fill="#94A3B8" fill-opacity="1">CÓMO TRABAJO</text><g class="q" style="animation-delay:0s"><text x="108" y="84" class="s" style="font-size:22px;font-weight:800" fill="#FFFFFF">El front muestra; el back permite.</text><text x="108" y="110" class="s" style="font-size:13px;font-weight:400" fill="#94A3B8">— sobre permisos y arquitectura · 1/3</text></g><g class="q" style="animation-delay:5s"><text x="108" y="84" class="s" style="font-size:22px;font-weight:800" fill="#FFFFFF">Primero entender el negocio. Después, el código.</text><text x="108" y="110" class="s" style="font-size:13px;font-weight:400" fill="#94A3B8">— sobre producto · 2/3</text></g><g class="q" style="animation-delay:10s"><text x="108" y="84" class="s" style="font-size:22px;font-weight:800" fill="#FFFFFF">Si se rompe en producción, no vale decir “lo escribió la IA”.</text><text x="108" y="110" class="s" style="font-size:13px;font-weight:400" fill="#94A3B8">— sobre IA con criterio · 3/3</text></g>
+</svg>

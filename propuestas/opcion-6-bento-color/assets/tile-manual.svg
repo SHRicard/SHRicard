@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="170" viewBox="0 0 294 170" role="img" aria-labelledby="t">
+  <title id="t">113 páginas de manual</title>
+  <defs><clipPath id="c"><rect x="5" y="2" width="284" height="166" rx="28"/></clipPath><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE047"/><stop offset="1" stop-color="#FACC15"/></linearGradient></defs>
+  <style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.up{opacity:0;animation:up .6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fade{opacity:0;animation:fd .45s ease-out forwards}@keyframes fd{to{opacity:1}}
+.blink{animation:bk 1.1s steps(1) infinite}@keyframes bk{50%{opacity:0}}
+</style>
+<rect x="5" y="2" width="284" height="166" rx="28" fill="url(#tg)"/><text x="30" y="40" class="s" style="font-size:11px;font-weight:700;letter-spacing:2px" fill="#422006" fill-opacity="0.75">DOCUMENTACIÓN</text><path d="M250 36 C245 31 239 31 235 33 V55 C239 53 245 53 250 58 C255 53 261 53 265 55 V33 C261 31 255 31 250 36 Z M250 36 V58" fill="none" stroke="#422006" stroke-width="2" stroke-linejoin="round"/><text x="28" y="106" class="s up" style="font-size:50px;font-weight:800;letter-spacing:-1.5px;animation-delay:.1s" fill="#422006">113</text><text x="30" y="135" class="s" style="font-size:14px;font-weight:700" fill="#422006">páginas de manual</text><text x="30" y="154" class="s" style="font-size:12px;font-weight:400" fill="#422006" fill-opacity="0.75">para una clienta no IT</text>
+</svg>
